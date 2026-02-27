@@ -1,0 +1,14 @@
+2026/02/23-09:00:06.860 40f0 Reusing MANIFEST C:\Users\aruna\Downloads\CheckIn_Alert\PlayWright_Automate_CheckIn_Alert\my_profile\Default\IndexedDB\https_kalvium.community_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/23-09:00:06.861 40f0 Recovering log #15
+2026/02/23-09:00:06.861 40f0 Reusing old log C:\Users\aruna\Downloads\CheckIn_Alert\PlayWright_Automate_CheckIn_Alert\my_profile\Default\IndexedDB\https_kalvium.community_0.indexeddb.leveldb/000015.log 
+2026/02/23-09:00:06.862 40f0 Delete type=2 #14
+2026/02/23-09:00:06.873 46e8 Level-0 table #20: started
+2026/02/23-09:00:06.889 46e8 Level-0 table #20: 659 bytes OK
+2026/02/23-09:00:06.893 46e8 Delete type=0 #15
+2026/02/23-09:00:06.893 46e8 Manual compaction at level-0 from '\x00\x08\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at '\x00\x08\x00\x00\x05' @ 173 : 1
+2026/02/23-09:00:06.894 46e8 Compacting 1@0 + 1@1 files
+2026/02/23-09:00:06.912 46e8 Generated table #21@0: 54 keys, 1203 bytes
+2026/02/23-09:00:06.912 46e8 Compacted 1@0 + 1@1 files => 1203 bytes
+2026/02/23-09:00:06.915 46e8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/23-09:00:06.915 46e8 Delete type=2 #20
+2026/02/23-09:00:06.916 46e8 Manual compaction at level-0 from '\x00\x08\x00\x00\x05' @ 173 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at (end)

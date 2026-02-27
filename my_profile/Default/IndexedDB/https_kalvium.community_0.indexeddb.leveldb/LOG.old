@@ -1,0 +1,25 @@
+2026/02/23-08:58:57.188 46e8 Reusing MANIFEST C:\Users\aruna\Downloads\CheckIn_Alert\PlayWright_Automate_CheckIn_Alert\my_profile\Default\IndexedDB\https_kalvium.community_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/23-08:58:57.189 46e8 Recovering log #8
+2026/02/23-08:58:57.189 46e8 Reusing old log C:\Users\aruna\Downloads\CheckIn_Alert\PlayWright_Automate_CheckIn_Alert\my_profile\Default\IndexedDB\https_kalvium.community_0.indexeddb.leveldb/000008.log 
+2026/02/23-08:58:57.190 46e8 Delete type=2 #7
+2026/02/23-08:58:57.209 46e8 Level-0 table #13: started
+2026/02/23-08:58:57.230 46e8 Level-0 table #13: 667 bytes OK
+2026/02/23-08:58:57.232 46e8 Delete type=0 #8
+2026/02/23-08:58:57.234 46e8 Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x00\x00\x05' @ 135 : 1
+2026/02/23-08:58:57.234 46e8 Compacting 1@0 + 1@1 files
+2026/02/23-08:58:57.258 46e8 Generated table #14@0: 50 keys, 1165 bytes
+2026/02/23-08:58:57.258 46e8 Compacted 1@0 + 1@1 files => 1165 bytes
+2026/02/23-08:58:57.259 46e8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/23-08:58:57.260 46e8 Delete type=2 #13
+2026/02/23-08:58:57.260 46e8 Manual compaction at level-0 from '\x00\x06\x00\x00\x05' @ 135 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/02/23-08:58:57.972 57ec Level-0 table #16: started
+2026/02/23-08:58:57.998 57ec Level-0 table #16: 649 bytes OK
+2026/02/23-08:58:58.000 57ec Delete type=2 #10
+2026/02/23-08:58:58.000 57ec Delete type=0 #12
+2026/02/23-08:58:58.001 46e8 Manual compaction at level-0 from '\x00\x07\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at '\x00\x07\x00\x00\x05' @ 154 : 1
+2026/02/23-08:58:58.001 46e8 Compacting 1@0 + 1@1 files
+2026/02/23-08:58:58.024 46e8 Generated table #17@0: 54 keys, 1200 bytes
+2026/02/23-08:58:58.024 46e8 Compacted 1@0 + 1@1 files => 1200 bytes
+2026/02/23-08:58:58.025 46e8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/23-08:58:58.026 46e8 Delete type=2 #16
+2026/02/23-08:58:58.027 46e8 Manual compaction at level-0 from '\x00\x07\x00\x00\x05' @ 154 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at (end)
