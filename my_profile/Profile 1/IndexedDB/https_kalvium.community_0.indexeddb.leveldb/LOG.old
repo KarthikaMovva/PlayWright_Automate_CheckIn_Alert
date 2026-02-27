@@ -1,0 +1,25 @@
+2026/02/27-09:28:29.804 2ba4 Reusing MANIFEST C:\Users\aruna\Downloads\CheckIn_Alert\PlayWright_Automate_CheckIn_Alert\my_profile\Profile 1\IndexedDB\https_kalvium.community_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/27-09:28:29.806 2ba4 Recovering log #5390
+2026/02/27-09:28:29.807 2ba4 Reusing old log C:\Users\aruna\Downloads\CheckIn_Alert\PlayWright_Automate_CheckIn_Alert\my_profile\Profile 1\IndexedDB\https_kalvium.community_0.indexeddb.leveldb/005390.log 
+2026/02/27-09:28:29.807 2ba4 Delete type=2 #5389
+2026/02/27-09:28:29.867 4228 Level-0 table #5395: started
+2026/02/27-09:28:29.884 4228 Level-0 table #5395: 659 bytes OK
+2026/02/27-09:28:29.885 4228 Delete type=0 #5390
+2026/02/27-09:28:29.886 2ba4 Manual compaction at level-0 from ' \x05\x08\x00\x00\x00' @ 72057594037927935 : 1 .. ' \x06\x08\x00\x00\x00' @ 0 : 0; will stop at ' \x05\x08\x00\x00\x05' @ 39076 : 1
+2026/02/27-09:28:29.886 2ba4 Compacting 1@0 + 1@1 files
+2026/02/27-09:28:29.890 2ba4 Generated table #5396@0: 2799 keys, 25135 bytes
+2026/02/27-09:28:29.890 2ba4 Compacted 1@0 + 1@1 files => 25135 bytes
+2026/02/27-09:28:29.891 2ba4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/27-09:28:29.891 2ba4 Delete type=2 #5395
+2026/02/27-09:28:29.892 2ba4 Manual compaction at level-0 from ' \x05\x08\x00\x00\x05' @ 39076 : 1 .. ' \x06\x08\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/02/27-09:28:30.676 4228 Level-0 table #5398: started
+2026/02/27-09:28:30.697 4228 Level-0 table #5398: 652 bytes OK
+2026/02/27-09:28:30.698 4228 Delete type=2 #5392
+2026/02/27-09:28:30.698 4228 Delete type=0 #5394
+2026/02/27-09:28:30.701 88c Manual compaction at level-0 from ' \x06\x08\x00\x00\x00' @ 72057594037927935 : 1 .. ' \x07\x08\x00\x00\x00' @ 0 : 0; will stop at ' \x06\x08\x00\x00\x05' @ 39095 : 1
+2026/02/27-09:28:30.702 88c Compacting 1@0 + 1@1 files
+2026/02/27-09:28:30.708 88c Generated table #5399@0: 2799 keys, 25137 bytes
+2026/02/27-09:28:30.709 88c Compacted 1@0 + 1@1 files => 25137 bytes
+2026/02/27-09:28:30.709 88c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/27-09:28:30.710 88c Delete type=2 #5398
+2026/02/27-09:28:30.711 88c Manual compaction at level-0 from ' \x06\x08\x00\x00\x05' @ 39095 : 1 .. ' \x07\x08\x00\x00\x00' @ 0 : 0; will stop at (end)

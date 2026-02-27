@@ -1,68 +1,70 @@
-from playwright.sync_api import sync_playwright
-from plyer import notification
+import os
+import sys
 import time
 import winsound
+from plyer import notification
+from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
-CHECK_INTERVAL = 2  # seconds
+TARGET_WEBSITE = "https://kalvium.community"
+alert_triggered = False
+
+# Fix path for EXE
+def resource_path(relative_path):
+    """ Get absolute path to resource (works for dev and PyInstaller EXE) """
+    if hasattr(sys, '_MEIPASS'):
+        return os.path.join(sys._MEIPASS, relative_path)
+    return os.path.join(os.path.abspath("."), relative_path)
+
+profile_path = resource_path("my_profile")
 
 with sync_playwright() as p:
-    browser = p.chromium.launch_persistent_context(
-        user_data_dir="./my_profile",
-        headless=False
+    context = p.chromium.launch_persistent_context(
+        user_data_dir=profile_path,
+        headless=False,
+        args=["--disable-cache"]
     )
 
-    page = browser.new_page()
-    page.goto("https://kalvium.community")  
+    page = context.pages[0] if context.pages else context.new_page()
 
-    print("Monitoring started...")
+    try:
+        page.goto(TARGET_WEBSITE, wait_until="load", timeout=60000)
+    except PlaywrightTimeoutError:
+        print("⚠️ Initial load timeout. Continuing...")
+
+    print("Listening for 'Mark Attendance' button...")
+
+    reload_interval = 60
+    last_reload_time = time.time()
 
     while True:
-        page.reload()
-        page.wait_for_timeout(2000)  # wait for page to load
+        try:
+            # 🔄 Auto reload every 60 seconds
+            if time.time() - last_reload_time > reload_interval:
+                print("🔄 Reloading page...")
+                page.reload(timeout=60000)
+                last_reload_time = time.time()
 
-        # Check if Mark button exists
-        if page.locator("text=Mark Attendance").count() > 0:
+            button = page.locator("button:has-text('Mark Attendance')")
 
-            # Windows popup notification
-            notification.notify(
-                title="Feature Alert",
-                message="Mark Attendance is now available!",
-                timeout=10
-            )
-            print("MARK BUTTON FOUND!")
+            if button.is_visible(timeout=3000):
+                if not alert_triggered:
+                    print("\n🚨 MARK ATTENDANCE BUTTON DETECTED!")
 
-            # Loud beep sound (3 times)
-            for _ in range(3):
-                winsound.PlaySound("alert.wav", winsound.SND_FILENAME)  # frequency, duration
-                time.sleep(0.5)
+                    notification.notify(
+                        title="Attendance Alert 🚨",
+                        message="Mark Attendance button is visible!",
+                        timeout=10
+                    )
 
-            break
+                    winsound.PlaySound("SystemExclamation", winsound.SND_ALIAS)
+                    alert_triggered = True
+            else:
+                alert_triggered = False
 
-        print("Not available yet...")
+        except PlaywrightTimeoutError:
+            alert_triggered = False
 
-        time.sleep(CHECK_INTERVAL)
+        except Exception as e:
+            print("Error:", e)
 
-    browser.close()
-
-
-#Step-1 to setup your personalized my_profile file to automate the login in a safe way.
-
-
-# from playwright.sync_api import sync_playwright
-
-# with sync_playwright() as p:
-#     browser = p.chromium.launch_persistent_context(
-#         user_data_dir="./my_profile",
-#         headless=False
-#     )
-
-#     page = browser.new_page()
-#     page.goto("https://example.com")
-
-#     print("Click 'Continue with Google' manually the first time.")
-#     input("After login completes, press Enter here...")
-
-#     browser.close()
-
-# Step - 1 run the commented code to record the session and cookies in my_profile folder and in step -2 run the uncommented code to automate the login process with help of my_profile folder created in step-1
-# In my_profile folder we will store the session and cookies in login.
+        time.sleep(5)
